@@ -1,0 +1,16 @@
+.toss .deck{max-width:none}
+.toss figure{border-top:3px solid var(--green);font-variant-numeric:tabular-nums}
+.toss table{width:100%;border-collapse:collapse;font-size:16px;text-align:right}
+.toss td,.toss th{padding:9px 3px;border-bottom:1px solid var(--line)}
+.toss tr>:first-child{text-align:left}
+.toss #rates tr:nth-child(odd) td{border-bottom:none}
+.toss #rates tr:nth-child(even) td{padding-top:2px;padding-bottom:13px}
+.toss #rates b{color:var(--red)}
+.toss #season{margin:4px 0 15px;max-width:235px;background:var(--paper)}
+.toss figure small,.toss details p,.toss #sources p{margin-top:14px}
+.toss summary{cursor:pointer;font-weight:bold}
+.toss details{margin:24px 0;border:1px solid var(--line);padding:17px}
+.toss .pace div{width:var(--value);background:var(--green);padding:6px 10px;color:var(--paper);margin:4px 0 12px}
+.toss .pace div:last-of-type{background:var(--red)}
+.toss .pull{color:var(--red);font:32px/1.2 var(--title);padding:25px 0;border-block:1px solid var(--line)}
+@media(max-width:540px){.toss table{font-size:13px}.toss figure{padding:13px}.toss .pull{font-size:26px}.toss .pace{font-size:14px}}

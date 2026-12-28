@@ -1,0 +1,12 @@
+node_modules/
+.netlify/
+.env*
+.DS_Store
+drafts/
+project-120/
+research/
+/*.zip
+/*.png
+package.json
+package-lock.json
+netlify.toml

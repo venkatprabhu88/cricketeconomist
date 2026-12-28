@@ -1,0 +1,71 @@
+{
+  "updatedDate": "2026-12-28",
+  "updatedLabel": "28 Dec 2026",
+  "editionNote": "Curated global briefing",
+  "aroundTheGrounds": [
+    {
+      "tag": "IPL 2027 · Auction",
+      "headline": "Pathirana breaks the bank at ₹28 crore",
+      "summary": "Mumbai Indians topped Rishabh Pant’s ₹27 crore mark in Goa, while uncapped Siddharth Joon fetched a record ₹19.75 crore from Lucknow."
+    },
+    {
+      "tag": "Test · Centurion",
+      "headline": "Bedingham’s 182 puts South Africa in command",
+      "summary": "After Temba Bavuma chose to bat first on Boxing Day, South Africa built a commanding WTC position against England, who lost Asa Tribe to eye surgery."
+    },
+    {
+      "tag": "Test · Melbourne",
+      "headline": "New Zealand squeeze Australia at the MCG",
+      "summary": "Choosing to bowl under overcast skies paid off early, leaving Australia 109–3 on Day 2 even with Pat Cummins and Josh Hazlewood back in the XI."
+    },
+    {
+      "tag": "WPL 2027 · Women’s",
+      "headline": "Mumbai leg shifts to Wankhede ahead of Jan 14 start",
+      "summary": "The 22-match season runs Jan 14–Feb 7 across Vadodara and Mumbai, with growing commercial backing led by Vespa joining MI Women as principal partner."
+    },
+    {
+      "tag": "T20I · India v Sri Lanka",
+      "headline": "India complete 3–0 sweep to hit 29 wins in 2026",
+      "summary": "Shreyas Iyer’s side closed the series with a 17-run win in the finale, capping a dominant white-ball calendar heading into 2027."
+    }
+  ],
+  "numberOfTheWeek": {
+    "stat": "52%",
+    "headline": "Share of the ₹223.25 crore IPL 2027 auction spend taken by just six players",
+    "summary": "Across 68 players sold in Goa, 40 went at base price while six headliners—led by Matheesha Pathirana (₹28 cr) and Sonny Baker (₹24 cr)—absorbed more than half the market. Mini-auctions don’t spread money evenly; they price scarcity.",
+    "barPct": 52,
+    "barLeftLabel": "Top 6 players · 52%",
+    "barRightLabel": "Other 62 players · 48%"
+  },
+  "moneyAndGovernance": [
+    {
+      "label": "Mini-auction inflation",
+      "text": "Pathirana’s ₹28 crore deal eclipsed Pant’s ₹27 crore mega-auction record, and Siddharth Joon’s ₹19.75 crore bid set a new high for an uncapped Indian player."
+    },
+    {
+      "label": "WPL’s commercial step-up",
+      "text": "Moving the Mumbai leg and knockouts to Wankhede adds stadium capacity alongside fresh franchise sponsors—Vespa with Mumbai Indians Women and KokoroBharat with Gujarat Giants."
+    },
+    {
+      "label": "Calendar crowding",
+      "text": "December’s split screen—two marquee Boxing Day Tests running alongside BBL 16 and South Africa’s ODI planning—keeps the franchise-versus-bilateral tension front and centre."
+    }
+  ],
+  "onTheCalendar": [
+    {
+      "window": "Late Dec",
+      "title": "Boxing Day Tests & BBL 16",
+      "detail": "South Africa v England (Centurion) and Australia v New Zealand (MCG) hit decisive days while the Big Bash rolls through its holiday stretch."
+    },
+    {
+      "window": "14 Jan – 7 Feb",
+      "title": "WPL 2027",
+      "detail": "22 matches across Vadodara and Wankhede Stadium, opening the 2027 franchise calendar."
+    },
+    {
+      "window": "Early 2027",
+      "title": "SA v ENG ODIs & IPL build-up",
+      "detail": "South Africa have named a full-strength ODI squad for England as IPL franchises digest their post-Goa rosters."
+    }
+  ]
+}

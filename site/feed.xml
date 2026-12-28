@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Cricket Economist</title>
+    <link>https://cricketeconomist.com/</link>
+    <atom:link href="https://cricketeconomist.com/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Data-driven cricket investigations, economics, and global briefings by Venkat Prabhu.</description>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>If chasing helps, why is the toss so close to 50–50?</title>
+      <link>https://cricketeconomist.com/toss</link>
+      <guid isPermaLink="true">https://cricketeconomist.com/toss</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <author>editor@cricketeconomist.com (Venkat Prabhu)</author>
+      <category>Decisions</category>
+      <description>Analysis of 1,243 IPL matches (2008–2026): captains choose to bowl nearly 80% of the time, yet toss winners split 181–181 over the last five seasons. Here’s why.</description>
+    </item>
+    <item>
+      <title>The curious single on 49</title>
+      <link>https://cricketeconomist.com/forty-nine</link>
+      <guid isPermaLink="true">https://cricketeconomist.com/forty-nine</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <author>editor@cricketeconomist.com (Venkat Prabhu)</author>
+      <category>Batting</category>
+      <description>Across 18 IPL seasons, batters take more singles on 49 than on 48 or 50—and lose fewer wickets doing it. A data-driven look at milestone incentives in T20 cricket.</description>
+    </item>
+    <item>
+      <title>What does a no-ball really cost?</title>
+      <link>https://cricketeconomist.com/no-ball</link>
+      <guid isPermaLink="true">https://cricketeconomist.com/no-ball</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <author>editor@cricketeconomist.com (Venkat Prabhu)</author>
+      <category>Bowling</category>
+      <description>Measuring 379 IPL no-ball sequences (2021–2025): a no-ball costs 3.76 extra runs on average—and leads to 10+ runs more often than it costs just 1.</description>
+    </item>
+    <item>
+      <title>Was Dhoni a bigger bet than Pant?</title>
+      <link>https://cricketeconomist.com/dhoni</link>
+      <guid isPermaLink="true">https://cricketeconomist.com/dhoni</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <author>editor@cricketeconomist.com (Venkat Prabhu)</author>
+      <category>Auctions &amp; Money</category>
+      <description>Comparing IPL auction bids by purse share: MS Dhoni’s $1.5m deal took 30% of Chennai’s 2008 cap, versus 22.5% for Rishabh Pant’s ₹27 crore bid in 2025.</description>
+    </item>
+  </channel>
+</rss>
