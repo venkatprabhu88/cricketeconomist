@@ -19,7 +19,7 @@ AUTHOR_NAME = "Venkat Prabhu"
 ABOUT_HTML = (
     '<section id="about"><div class="label kicker">From the editor</div>\n'
     '<h2>Why The Cricket Economist?</h2>\n'
-    '<p>I’m Venkat Prabhu. At 38, I still try to catch every match I can—Tests, T20s, '
+    '<p>I’m Venkat Prabhu, and I try to catch every cricket match I can—Tests, T20s, '
     'the IPL, the Big Bash, women’s cricket, all of it. I also love numbers. '
     '<cite>The Cricket Economist</cite> is where those two obsessions meet: data-driven '
     'stories that look at cricket through an analytical lens and test what we think we know '
