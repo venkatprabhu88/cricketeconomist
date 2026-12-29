@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 740" role="img" aria-labelledby="t"><title id="t">A gold cricket trophy throws a shadow in the shape of a scorecard marked 21 of 22</title>
+<defs>
+<pattern id="lines" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M1 0V7" stroke="#193e35" stroke-width="2" opacity=".55"/></pattern>
+<pattern id="grid" width="38" height="28" patternUnits="userSpaceOnUse"><path d="M38 0H0V28" fill="none" stroke="#28493c" stroke-width="1.4" opacity=".65"/></pattern>
+<radialGradient id="paper"><stop stop-color="#365b4c"/><stop offset="1" stop-color="#0b362f"/></radialGradient>
+<linearGradient id="metal"><stop stop-color="#7f4927"/><stop offset=".11" stop-color="#edb559"/><stop offset=".23" stop-color="#fbe5a0"/><stop offset=".32" stop-color="#c9873d"/><stop offset=".58" stop-color="#f6c566"/><stop offset=".72" stop-color="#956328"/><stop offset=".89" stop-color="#684021"/><stop offset="1" stop-color="#f9d07b"/></linearGradient>
+<filter id="texture"><feTurbulence baseFrequency=".45" type="fractalNoise" numOctaves="3"/></filter>
+<g id="handle"><path d="M294 205C205 108 97 204 164 302Q197 353 318 379" stroke="#754927" fill="none" stroke-width="31"/><path d="M294 203C197 105 104 207 168 301Q200 350 318 376" stroke="#efb450" fill="none" stroke-width="19"/><path d="M294 201C205 104 97 196 170 295Q207 345 318 373" stroke="#fff1bf" fill="none" stroke-width="4"/><path d="M210 170Q185 286 121 394L164 365L183 404Q224 248 210 170" fill="#d95d42"/><path d="M211 175L233 390L255 356L282 369Q232 253 211 175" fill="#9c3026"/></g>
+</defs>
+<path fill="url(#paper)" d="M0 0H960V740H0z"/>
+<circle cx="386" cy="348" r="300" fill="none" stroke="#dbbe79" opacity=".5" stroke-width="1.5"/>
+<circle cx="386" cy="348" r="320" fill="none" stroke="#dbbe79" opacity=".5" stroke-width="19" stroke-dasharray="1 7"/>
+<g stroke="#93a28a" opacity=".45" fill="none"><path d="M0 566Q471 456 960 566M0 585Q471 475 960 585M0 657Q470 550 960 657M0 681Q470 574 960 681"/><path d="M0 645Q470 538 960 645" stroke-dasharray="2 6" stroke-width="55"/></g>
+<g transform="translate(670 360) rotate(13)"><rect x="-231" y="-270" width="470" height="600" fill="#071f1d"/><rect x="-244" y="-282" width="470" height="600" fill="#f2e6c8"/><rect x="-228" y="-262" width="438" height="557" stroke="#7d4b34" fill="none" stroke-width="2"/><rect x="-210" y="-194" width="402" height="465" fill="url(#grid)"/><text x="-10" y="-216" text-anchor="middle" font-family="Georgia,serif" font-size="26" letter-spacing="6" fill="#2c493b">SCORECARD</text><path d="M-198 -173h382M-198 -84h382M-198 109h382M-198 197h382" fill="none" stroke="#133629" stroke-width="2"/><path d="M-46 -167l15 12 8-19m25 8h20m30 6l15-3m44-9l-15 19m4-16l13 18m16-13h14m-163 337h54m70-9h33m35-5l-18 19m3-16l13 14" stroke="#294e44" stroke-width="4" fill="none"/></g>
+<ellipse cx="341" cy="642" rx="280" ry="36" fill="#0b2926"/>
+<g transform="translate(-15 0)"><use href="#handle"/><use href="#handle" transform="translate(776 0) scale(-1 1)"/>
+<path d="M205 142Q216 413 351 438Q393 493 310 535L299 560H476L463 535Q389 486 426 438Q554 411 571 142Z" fill="url(#metal)" stroke="#3a3022" stroke-width="4"/>
+<path d="M212 156Q258 462 418 425Q539 406 569 159Q453 197 212 156Z" fill="url(#lines)" opacity=".43"/>
+<path d="M224 182Q267 403 349 420Q294 350 278 182Z" fill="#fff2b8" opacity=".63"/><path d="M474 181Q477 352 422 417Q504 401 549 180Z" fill="#352f20" opacity=".45"/>
+<ellipse cx="388" cy="142" rx="190" ry="36" fill="#ffdf8e"/><ellipse cx="388" cy="140" rx="176" ry="22" fill="#694921"/>
+<path d="M219 184Q397 227 559 184M297 380Q395 401 486 380M350 435Q398 449 431 435M307 536Q380 550 472 536" stroke="#805024" stroke-width="6" fill="none"/>
+<circle cx="389" cy="286" r="68" fill="#e3a644" stroke="#56361b" stroke-width="3"/><circle cx="389" cy="286" r="57" fill="#fff0bd"/><text x="389" y="321" fill="#694724" text-anchor="middle" font-family="Georgia,serif" font-size="102" font-weight="bold">1</text>
+<path d="M269 552H501L531 649H239Z" stroke="#d8a34c" stroke-width="6" fill="#162b29"/><path d="M281 568H490L501 630H266Z" fill="#e5b661"/><text fill="#283f35" x="385" y="597" font-family="Georgia,serif" font-size="20" text-anchor="middle" font-weight="bold">PLAYER OF</text><text fill="#283f35" x="385" y="619" font-family="Georgia,serif" font-size="20" text-anchor="middle" font-weight="bold">THE MATCH</text></g>
+<g transform="translate(670 386) rotate(-11)"><rect x="-189" y="-105" width="378" height="210" fill="#ede0bd"/><rect x="-181" y="-96" width="362" height="192" rx="5" fill="none" stroke="#a73224" stroke-width="9"/><rect x="-169" y="-84" width="338" height="168" fill="none" stroke="#a73224" stroke-width="2"/><text x="0" y="-38" text-anchor="middle" font-family="sans-serif" font-weight="bold" fill="#a73224" font-size="26" letter-spacing="5">MODEL RANK</text><text x="0" y="59" font-size="106" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" fill="#a73224">21<tspan font-size="40"> of </tspan>22</text></g>
+<path d="M34 34H926V706H34Z" stroke="#f1deb0" fill="none" opacity=".4"/><path filter="url(#texture)" opacity=".22" style="mix-blend-mode:soft-light" d="M0 0H960V740H0z"/>
+</svg>

@@ -1,5 +1,32 @@
 [
   {
+    "slug": "krunal-pandya.html",
+    "canonicalPath": "/krunal-pandya",
+    "kicker": "Player impact",
+    "league": "IPL 2017 final",
+    "category": "Player impact",
+    "titleHtml": "How did the Player of the Match finish <em>second-last?</em>",
+    "plainTitle": "How did the Player of the Match finish second-last?",
+    "seoTitle": "How did the Player of the Match finish second-last? · The Cricket Economist",
+    "deck": "Krunal Pandya made 47 in Mumbai’s one-run win. My model ranked him 21st out of 22. What did it miss?",
+    "seoDescription": "Krunal Pandya won Player of the Match in the 2017 IPL final. My model ranked him 21st out of 22. Three sixes help explain why.",
+    "keywords": [
+      "Krunal Pandya",
+      "2017 IPL final",
+      "Player of the Match",
+      "Mumbai Indians",
+      "Mitchell Johnson"
+    ],
+    "readTime": "3 min read",
+    "date": "2026-12-28",
+    "dateLabel": "Dec 2026",
+    "featured": true,
+    "hasData": true,
+    "cover": "assets/award.svg",
+    "coverAlt": "A Player of the Match trophy beside a scorecard stamped 21 of 22",
+    "ogImage": "assets/og/krunal-pandya.png"
+  },
+  {
     "slug": "toss.html",
     "canonicalPath": "/toss",
     "kicker": "Decisions",
@@ -14,7 +41,7 @@
     "readTime": "5 min read",
     "date": "2026-12-28",
     "dateLabel": "Dec 2026",
-    "featured": true,
+    "featured": false,
     "hasData": true,
     "cover": "assets/oval.svg",
     "coverAlt": "An illustrated red cricket ball above a floodlit cricket ground",
